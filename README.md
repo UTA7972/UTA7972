@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm UTA7972(KS) 👋
+Aspiring Software Engineer / ML Enthusiast  
+Experienced with Python, C++, MATLAB, Web Development
 
-<!--
-**UTA7972/UTA7972** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 🧩 About Me
+- Currently learning **software engineering & applied machine learning**
+- Interested in **computer vision, model design, and backend development**
+- Working on **portfolio projects to build production-level skills**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🔧 Tech Skills
+| Category | Skills |
+|----------|--------|
+| Languages | Python, C++, MATLAB, HTML/CSS, JavaScript |
+| ML/DL | TensorFlow, OpenCV |
+| Tools | Git, VSCode, Google Colab |
+| Other | Linux basics, Apache web server |
+
+---
+
+### 🚀 Portfolio (In Progress)
+| Project | Description | Tech |
+|----------|-------------|------|
+| Image Classification | ViT-based model | Python, TensorFlow |
+| Pose-Controlled Tetris | Real-time pose detection to control Tetris | Python, OpenCV |
+| Static Web Portfolio | Simple personal homepage | HTML, CSS, Apache |
+
+---
+
+### 📬 Contact
+- GitHub: https://github.com/UTA7972
+- Email: s.k.lovesjazz@gmail.com
+
+---
+
+> ⚡ Currently seeking **software developer / machine learning assistant** part-time roles.
