@@ -21,12 +21,13 @@ Experienced with Python, C++, MATLAB, Web Development
 
 ---
 
-### 🚀 Portfolio (In Progress)
+### 🚀 Portfolio
+
 | Project | Description | Tech |
 |----------|-------------|------|
-| Image Classification | ViT-based model | Python, TensorFlow |
-| Pose-Controlled Tetris | Real-time pose detection to control Tetris | Python, OpenCV |
-| Static Web Portfolio | Simple personal homepage | HTML, CSS, Apache |
+| Deepfake Detection | Vision Transformer based Deepfake detection research | Python, TensorFlow |
+| Motion Tetris | Gesture controlled Tetris using computer vision | Python, MediaPipe |
+| PlayWith | Minecraft server introduction website | HTML, CSS |
 
 ---
 
