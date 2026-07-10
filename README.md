@@ -1,4 +1,4 @@
-# Hi, I'm UTA7972(KS) 👋
+# Hi, I'm UTA7972(S.K) 👋
 Aspiring Software Engineer / ML Enthusiast  
 Experienced with Python, C++, MATLAB, Web Development
 
